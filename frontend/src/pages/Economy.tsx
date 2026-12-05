@@ -3,7 +3,7 @@ import axios from 'axios';
 import { DollarSign, Briefcase, Activity, TrendingUp, Building2, ShoppingCart } from 'lucide-react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://ai-worldsim.onrender.com/api';
 
 export default function Economy() {
     const [eco, setEco] = useState<any>(null);

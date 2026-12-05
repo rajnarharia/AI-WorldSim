@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { Activity, Target, Brain, Briefcase, Heart, Zap, Crosshair } from 'lucide-react';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://ai-worldsim.onrender.com/api';
 
 function AgentInspector({ agent, onClose }: any) {
     if (!agent) return null;

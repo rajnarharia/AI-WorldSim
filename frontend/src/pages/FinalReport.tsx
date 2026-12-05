@@ -9,7 +9,7 @@ export default function FinalReport() {
     const [error, setError] = useState<string | null>(null);
 
     useEffect(() => {
-        fetch('http://localhost:8000/api/experiments')
+        fetch('https://ai-worldsim.onrender.com/api/experiments')
             .then(res => res.json())
             .then(data => setExperiments(data))
             .catch(err => console.error(err));
@@ -17,7 +17,7 @@ export default function FinalReport() {
 
     const fetchReport = async (id: number) => {
         try {
-            const res = await fetch(`http://localhost:8000/api/experiments/${id}/report`);
+            const res = await fetch(`https://ai-worldsim.onrender.com/api/experiments/${id}/report`);
             if (res.ok) {
                 const data = await res.json();
                 setReport(data);
@@ -43,7 +43,7 @@ export default function FinalReport() {
         setLoading(true);
         setError(null);
         try {
-            const res = await fetch(`http://localhost:8000/api/experiments/${selectedExpId}/generate-report`, { method: 'POST' });
+            const res = await fetch(`https://ai-worldsim.onrender.com/api/experiments/${selectedExpId}/generate-report`, { method: 'POST' });
             const data = await res.json();
             if (!res.ok) {
                 throw new Error(data.detail || "Failed to generate report");
@@ -58,7 +58,7 @@ export default function FinalReport() {
 
     const handleExport = (type: string) => {
         if (!selectedExpId) return;
-        window.open(`http://localhost:8000/api/experiments/${selectedExpId}/export/${type}`, '_blank');
+        window.open(`https://ai-worldsim.onrender.com/api/experiments/${selectedExpId}/export/${type}`, '_blank');
     };
 
     return (

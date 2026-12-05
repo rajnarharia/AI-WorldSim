@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { BarChart2, Info, Activity } from 'lucide-react';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://ai-worldsim.onrender.com/api';
 
 export default function Analytics() {
     const [defs, setDefs] = useState<any>(null);

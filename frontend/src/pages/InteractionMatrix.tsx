@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { ArrowRightLeft, Target } from 'lucide-react';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://ai-worldsim.onrender.com/api';
 
 export default function InteractionMatrix() {
     const [matrix, setMatrix] = useState<any>(null);

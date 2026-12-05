@@ -5,7 +5,7 @@ import {
     ArrowRight, Activity, Database, Check, X, FileText, ChevronRight, Sliders, Layers
 } from 'lucide-react';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://ai-worldsim.onrender.com/api';
 
 interface ModelSlotConfig {
     slot: string;

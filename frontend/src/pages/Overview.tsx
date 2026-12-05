@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Users, Briefcase, DollarSign, Shield, Heart, Scale, Link as LinkIcon, Activity } from 'lucide-react';
 import { AreaChart, Area, ResponsiveContainer, YAxis } from 'recharts';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://ai-worldsim.onrender.com/api';
 
 function MetricCard({ title, value, icon: Icon, trend, trendLabel, colorClass }: any) {
     const sparkData = Array.from({length: 10}).map((_,i) => ({ val: Math.random() * 10 + 50 + (trend > 0 ? i : -i) }));
