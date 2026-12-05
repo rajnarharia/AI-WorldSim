@@ -8,3 +8,4 @@ pytest
 pytest-asyncio
 google-genai
 python-dotenv
+httpx
